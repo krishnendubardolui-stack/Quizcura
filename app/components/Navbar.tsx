@@ -8,12 +8,13 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   // Animation for the Navbar sliding down from the top
+  // Removed the 'ease' property to bypass the strict Netlify TypeScript build error
   const navVariants = {
     hidden: { y: -100, opacity: 0 },
     visible: { 
         y: 0, 
         opacity: 1, 
-        transition: { duration: 0.8, ease: "easeOut", delay: 3.5 } 
+        transition: { duration: 0.8, delay: 3.5 } 
     }
   };
 
